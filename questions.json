@@ -1,0 +1,242 @@
+{
+  "heading": "G4_Noun (Abstract and Concrete)",
+  "topics": [
+    {
+      "heading": "Noun (Abstract and Concrete)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word in this sentence is a concrete noun?<br> \"Lily placed the books on the wooden table.\"",
+    "options": [
+      { "text": "Happiness" },
+      { "text": "Books" },
+      { "text": "Thought" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word in this sentence is an abstract noun?<br> \"The girl was filled with excitement before her birthday party.\"",
+    "options": [
+      { "text": "Excitement" },
+      { "text": "Before" },
+      { "text": "Girl" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the concrete noun in this sentence:<br> \"The ocean waves crashed against the shore.\"",
+    "options": [
+      { "text": "Ocean" },
+      { "text": "Against" },
+      { "text": "Crashed" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following is an abstract noun?",
+    "options": [
+      { "text": "Chair" },
+      { "text": "Friendship" },
+      { "text": "Apple" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Find the abstract noun in this sentence:<br> \"Her kindness towards others made her popular.\"",
+    "options": [
+      { "text": "Kindness" },
+      { "text": "Others" },
+      { "text": "Popular" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Which sentence contains a concrete noun?",
+    "options": [
+      { "text": "I felt happy when I won the race." },
+      { "text": "She was filled with hope for the future." },
+      { "text": "The dog barked loudly at the stranger." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which noun is abstract in this sentence? <br>\"His courage helped him win the race.\"",
+    "options": [
+      { "text": "Courage" },
+      { "text": "Race" },
+      { "text": "Helped" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Choose the concrete noun from the options below:",
+    "options": [
+      { "text": "Laughter" },
+      { "text": "Tree" },
+      { "text": "Jealousy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which of these words is a concrete noun?",
+    "options": [
+      { "text": "Honesty" },
+      { "text": "Pencil" },
+      { "text": "Trust" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the abstract noun in this sentence: <br>\"She felt relief after finishing her homework.\"",
+    "options": [
+      { "text": "Homework" },
+      { "text": "Felt" },
+      { "text": "Relief" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the abstract noun:",
+    "options": [
+      { "text": "Car" },
+      { "text": "Hope" },
+      { "text": "Bottle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of these is a concrete noun?",
+    "options": [
+      { "text": "Honesty" },
+      { "text": "Cloud" },
+      { "text": "Intelligence" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Select the abstract noun from the sentence:<br> \"Her bravery was admired by all.\"",
+    "options": [
+      { "text": "Bravery" },
+      { "text": "Admired" },
+      { "text": "Her" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the concrete noun:<br> \"The baby smiled when she saw the teddy bear.\"",
+    "options": [
+      { "text": "Saw" },
+      { "text": "Smiled" },
+      { "text": "Teddy bear" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Which word is an abstract noun?",
+    "options": [
+      { "text": "Desk" },
+      { "text": "Anger" },
+      { "text": "Window" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the abstract noun:<br> \"Her love for music was endless.\"",
+    "options": [
+      { "text": "Love" },
+      { "text": "Music" },
+      { "text": "Endless" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Find the concrete noun: <br>\"The baker made fresh bread every morning.\"",
+    "options": [
+      { "text": "Baker" },
+      { "text": "Bread" },
+      { "text": "Both Baker and Bread" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the concrete noun:<br> \"The artist painted a beautiful picture.\"",
+    "options": [
+      { "text": "Artist" },
+      { "text": "Beautiful" },
+      { "text": "Painted" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which noun is abstract?",
+    "options": [
+      { "text": "Dream" },
+      { "text": "House" },
+      { "text": "Door" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Select the abstract noun:",
+    "options": [
+      { "text": "Chair" },
+      { "text": "Tree" },
+      { "text": "Wisdom" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the phrase \"cast about\" mean?",
+    "options": [
+      { "text": "To search for something in a determined way" },
+      { "text": "To throw something far" },
+      { "text": "To draw a picture" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the idiom \"barking up the wrong tree\" mean?",
+    "options": [
+      { "text": "Climbing a tree" },
+      { "text": "Blaming the wrong person or looking in the wrong place" },
+      { "text": "Yelling loudly at someone" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the idiom \"when pigs fly\" mean?",
+    "options": [
+      { "text": "Something impossible or that will never happen" },
+      { "text": "Something that happens every day" },
+      { "text": "Something exciting and surprising" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
